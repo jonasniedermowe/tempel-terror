@@ -1,0 +1,13 @@
+[package]
+name = "tempelterror"
+version = "0.3.0"
+edition = "2024"
+[dependencies]
+regeln = { path = "../regeln" }
+bevy = { version = "=0.20.1", default-features = false, features = [
+  "std", "multi_threaded", "async_executor", "bevy_log", "bevy_state", "bevy_asset", "reflect_auto_register",
+  "bevy_winit", "bevy_window", "x11", "keyboard", "mouse", "bevy_gilrs", "gamepad",
+  "bevy_render", "bevy_core_pipeline", "bevy_pbr", "bevy_mesh", "bevy_camera", "bevy_color", "bevy_image", "png", "bevy_shader", "bevy_material",
+  "bevy_light", "bevy_text", "bevy_ui", "bevy_ui_render", "bevy_anti_alias", "bevy_post_process",
+  "bevy_audio", "wav", "vorbis",
+] }

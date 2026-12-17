@@ -1,0 +1,29 @@
+TEMPEL TERROR 0.3
+
+Starten: tempelterror.exe doppelklicken (Mac: Tempelterror.app). Den Ordner "musik" daneben liegen lassen.
+Tastatur und Controller gehen gemischt, bis zu 4 Spieler.
+
+                        Tastatur links   Tastatur rechts          Xbox     PlayStation
+  Laufen                WASD             Pfeiltasten              Stick    Stick
+  Springen (2x Salto)   Leertaste        Enter                    A        Kreuz
+  Waffe wechseln        Q                Minus                    Y        Dreieck
+  Kraft                 F                Shift rechts             B        Kreis
+  Sprinten              Shift links      Komma oder Strg rechts   RT       R2
+  Trinken               E                Punkt                    X        Viereck
+  Pause                 Esc              Esc                      Start    Options
+  Startbild: Hoch/Runter = Startpunkt, T oder Select = Schwierigkeit, B oder LB = Mitlaeufer. F11 = Vollbild.
+
+Ziel
+  Nach rechts bis zum Tor und unterwegs genug Kalorien essen. Angegriffen wird von allein.
+  10 Etappen bis zum Tempel, dann 20 Etagen. Wer in eine Grube faellt, verliert Leben.
+  Gegnern auf den Kopf springen geht. Rote Faesser explodieren. Gefallene weckt ihr, indem ihr danebensteht.
+
+Essen formt den Koerper (farbiger Kreis unter dem Essen)
+  Rot = Protein: mehr Schaden, breite Schultern. Gelb = Fett: mehr Leben, langsamer. Blau = Kohlenhydrate: Tempo und Puste.
+
+Getraenke
+  Stoner Juice stapelt sich: mehr kritische Treffer, immer wilderes Bild. Xanni beendet das sofort.
+  Zu viele Xanni machen muede: alles wird langsam und verschwommen.
+
+Werte aendern: spiel.ron mit einem Texteditor oeffnen, speichern, Spiel neu starten.
+Protokoll: %APPDATA%\Tempelterror\protokoll.txt
